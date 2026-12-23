@@ -1,20 +1,25 @@
-# Hi, I’m Benedicta 👋🏾
+<h1 align="center">Hi, I’m Benedicta 👋🏾</h1>
+<p align="center"><b>Technical Support · Cloud & DevOps</b><br>I help people get unstuck. 💚</p>
 
-**Technical & Customer Support Specialist | Growing in Cloud and DevOps**
+---
 
-I enjoy helping people who are stuck. I listen, find the problem and explain the fix in simple words.
+I used to be a secretary. Today I troubleshoot, build and learn in tech. What hasn’t changed is that I care about people. When someone is frustrated, I want them to leave smiling.
 
-## What I work with
-- **Support:** customer and technical support, troubleshooting
-- **Tools:** HubSpot, Intercom, Zendesk, Freshdesk, Salesforce
-- **Cloud and DevOps:** Linux, Docker, Kubernetes, CI/CD, GitHub Actions
+## ✨ My latest projects
 
-## My recent projects
-- 💚 [Mini Help Desk](https://github.com/otiebhoriabenedicta-ctrl/mini-help-desk): support tickets with Supabase and Row Level Security
-- 🛒 [Benin Price Tracker](https://github.com/otiebhoriabenedicta-ctrl/benin-price-tracker): market prices with FastAPI, Docker and GitHub Actions
+### 💚 Mini Help Desk
+Someone has a problem, sends a ticket, and it reaches me safely.
+`Supabase` `JavaScript` `GitHub Pages`
+[Try it](https://otiebhoriabenedicta-ctrl.github.io/mini-help-desk/) · [See the code](https://github.com/otiebhoriabenedicta-ctrl/mini-help-desk)
 
-## Currently
-Open to remote support and junior DevOps opportunities.
+### 🛒 Benin Price Tracker
+An app for sharing market prices, starting with Benin City.
+`FastAPI` `SQLite` `Docker` `GitHub Actions`
+[See the code](https://github.com/otiebhoriabenedicta-ctrl/benin-price-tracker)
 
-## Let’s connect
+## 🧰 My toolbox
+Linux · Docker · Kubernetes · CI/CD · HubSpot · Intercom · Zendesk · Freshdesk · Salesforce
+
+## 🤝🏾 Let’s talk
+I’m open to remote roles.
 📧 otiebhoriabenedicta@gmail.com
