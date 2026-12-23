@@ -1,4 +1,4 @@
-### Hi, I’m Benedicta
+![Hi, I’m Benedicta](banner.svg)
 
 **Technical Support · Cloud & DevOps**  
 I help people get unstuck.
