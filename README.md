@@ -1,4 +1,4 @@
-$\Huge{\textsf{\textbf{Hi, I am Benedicta}}}$
+### Hi, I’m Benedicta
 
 **Technical Support · Cloud & DevOps**  
 I help people get unstuck.
